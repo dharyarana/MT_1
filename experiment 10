@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Responsive Navbar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">ShopEase</a>
+
+        <input type="checkbox" id="menu" class="menu">
+        <label for="menu" class="hamburger" aria-label="Toggle navigation">&#9776;</label>
+
+        <nav class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="#" class="action-link">Cart &#128722;</a>
+            <a href="#" class="action-link">Login</a>
+        </div>
+    </header>
+
+    <main class="content">
+        <h1>Welcome to ShopEase!</h1>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </main>
+
+</body>
+</html>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: white;
+    color: #222;
+}
+
+.navbar {
+    background-color: #262626;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 28px;
+    position: relative;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a,
+.nav-actions a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover,
+.nav-actions a:hover {
+    color: #d4d2d2;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.menu,
+.hamburger {
+    display: none;
+}
+
+.content {
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.content h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.content p {
+    font-size: 16px;
+    color: #555;
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+        font-size: 24px;
+        cursor: pointer;
+        user-select: none;
+        order: 2;
+    }
+
+    .nav-actions {
+        order: 3;
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        width: 100%;
+        background-color: #2f2f2f;
+        padding: 20px 0;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        order: 4;
+    }
+
+    .menu:checked ~ .nav-links {
+        display: flex;
+    }
+}
