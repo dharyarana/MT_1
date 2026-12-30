@@ -6,35 +6,41 @@
     <title>Experiment 2</title>
 </head>
 <body>
-    <h1><center>Global Daily News</center></h1>
-    <center>You trusted Source for latest Update</center>
-    <hr>
-    <nav><center><a href="#">world</a><span> | </span>
-    <a href="#">sports</a>
-    <span> | </span>
-    <a href="#">Entertainment</a>
-    <span> | </span>
-    <a href="#">Podcast</a></center></nav>
-    <hr>
-    <p>World News</p>
-    <p>Today's top headline:Global leader meets to discuss climate change initiative.</p>
-    <img src="./multimedia/bbc.png" alt="loading error" width="400" height="300">
+    <center><h1>Global Daily News</h1></center>
+    <center><p>Your tested Source for Latest Updates</p></center>
+    <nav><center>
+        <a href="#">World</a> |
+        <a href="#">Sports</a> |
+        <a href="#">Entertainment</a> |
+        <a href="#">Podcast</a> |
+        <a href="#">Contact</a> |
+    </center></nav>
+    <h3>World News</h3>
+    <p>Todays top headline : Global leaders meet to discuss climate change initiatives</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOL4nkgcLfL_HGWwJBOzb_hc3HKNU1XUnUSLO7b_V0Tw&s" alt="BBC">
+    
     <br>
-    <a href="www.bbc.com">Read more on BBC</a>
-    <h2>Sports Updates</h2>
-    <p>Highlights of yesterday's football match with thrilling last-minute goal!</p>
-    <iframe src="https://www.youtube.com/embed/9kIuwwxJ9JU?si=Kyxg792lnr876B7R" title="YouTube video player" width="600" height="300"></iframe>"
-    <hr>
-    <h2>Entertainment Buzz</h2>
-    <p>New movie trailer released today.Fans are excited!</p>
-    <video controls width="600" height="400">
-        <source src="multimedia/Avengers Doomsday  Official Trailer  In Theaters December 18 - Marvel Entertainment (720p, h264).mp4" type="video/mp4" >
-    </video>
-    <h2>News podcast</h2>
-    <p>Listen to our latest news podcast .</p>
-    <audio controls>
-        <source src="multimedia/podcast.mp3" type="audio/mpeg">
-        </audio>
+    <br>
+    <a href="#">Read more on BBC</a>
+
+    <h2>Sports Update</h2>
+    <p>Highlight of yesterday's football match with thrilling last-minute goals!</p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/aqz-KE-bpKQ?si=IWxVtlwlbtJ5pc8R" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <h1>Entertainment buzz</h1>
+    <p>New movie trailer released today. Fans are excited!</p>
+    
+    <video height="317" width="564" controls muted autoplay src="./hd.mp4"></video>
+
+    <br><br>
+    <h2>New Podcast</h2>
+    <p>Listen to today's top Headlines:</p>
+    <audio controls muted loop src="./music.mp3"></audio>
+    <br><br>
+    <h2>Contact Us</h2>
+    <p>Email: info@globalnews.com</p>
+    <p>&copy; 2026 Global Daily News</p>
+
 
 </body>
 </html>
